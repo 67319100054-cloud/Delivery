@@ -1,0 +1,106 @@
+{
+  "placeholderImages": [
+    {
+      "id": "restaurant-1",
+      "description": "Thai food assortment on a table",
+      "imageUrl": "https://images.unsplash.com/photo-1637806930600-37fa8892069d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx0aGFpJTIwZm9vZHxlbnwwfHx8fDE3Njk2ODM1Mzd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "thai food"
+    },
+    {
+      "id": "restaurant-2",
+      "description": "Interior of a modern pizza restaurant",
+      "imageUrl": "https://images.unsplash.com/photo-1558138838-76294be30005?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwaXp6YSUyMHJlc3RhdXJhbnR8ZW58MHx8fHwxNzY5NjU3MTExfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pizza restaurant"
+    },
+    {
+      "id": "restaurant-3",
+      "description": "A platter of various sushi rolls",
+      "imageUrl": "https://images.unsplash.com/photo-1765100023015-941b763b78c3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c3VzaGklMjBwbGF0dGVyfGVufDB8fHx8MTc2OTY3MjQzM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sushi platter"
+    },
+    {
+      "id": "restaurant-4",
+      "description": "A close-up of a gourmet burger and fries",
+      "imageUrl": "https://images.unsplash.com/photo-1610440042657-612c34d95e9f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxnb3VybWV0JTIwYnVyZ2VyfGVufDB8fHx8MTc2OTYzMDkwNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "gourmet burger"
+    },
+    {
+      "id": "restaurant-5",
+      "description": "An assortment of colorful tacos on a plate",
+      "imageUrl": "https://images.unsplash.com/photo-1618215701925-100abf073bf0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxhc3NvcnRtZW50JTIwdGFjb3N8ZW58MHx8fHwxNzY5NzAxNDAxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "assortment tacos"
+    },
+    {
+      "id": "restaurant-6",
+      "description": "A Vietnamese banh mi sandwich cut in half",
+      "imageUrl": "https://images.unsplash.com/photo-1675289057817-c9314ae75ca0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxiYW5oJTIwbWl8ZW58MHx8fHwxNzY5NTczNzI5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "banh mi"
+    },
+    {
+      "id": "food-1",
+      "description": "A plate of Pad Thai with lime and peanuts",
+      "imageUrl": "https://images.unsplash.com/photo-1617093727343-374698b1b08d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cGFkJTIwdGhhaXxlbnwwfHx8fDE3Njk2MDM4NTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pad thai"
+    },
+    {
+      "id": "food-2",
+      "description": "A bowl of Thai green curry with chicken",
+      "imageUrl": "https://images.unsplash.com/photo-1637341207266-996c20e3ae93?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxncmVlbiUyMGN1cnJ5fGVufDB8fHx8MTc2OTY4OTc1MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "green curry"
+    },
+    {
+      "id": "food-3",
+      "description": "Crispy fried vegetable spring rolls",
+      "imageUrl": "https://images.unsplash.com/photo-1582454235987-1e597bafcf58?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzcHJpbmclMjByb2xsc3xlbnwwfHx8fDE3Njk3MDE0MDF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "spring rolls"
+    },
+    {
+      "id": "food-4",
+      "description": "A classic Margherita pizza with basil",
+      "imageUrl": "https://images.unsplash.com/photo-1598023696416-0193a0bcd302?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtYXJnaGVyaXRhJTIwcGl6emF8ZW58MHx8fHwxNzY5Njk1NzgyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "margherita pizza"
+    },
+    {
+      "id": "food-5",
+      "description": "A slice of pepperoni pizza being lifted",
+      "imageUrl": "https://images.unsplash.com/photo-1544982503-9f984c14501a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cGVwcGVyb25pJTIwcGl6emF8ZW58MHx8fHwxNzY5NTk2MjMxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pepperoni pizza"
+    },
+    {
+      "id": "food-6",
+      "description": "Three ground beef tacos with toppings and salsa",
+      "imageUrl": "https://storage.googleapis.com/project-os-prod-public/v2/tools/cloud-code/prompt-grid/9eb537b0-845a-4530-8025-502a1147e45e.png",
+      "imageHint": "steak tacos"
+    },
+    {
+      "id": "food-7",
+      "description": "A large chicken burrito cut in half",
+      "imageUrl": "https://images.unsplash.com/photo-1625944033328-9550503f56b0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjaGlja2VuJTIwYnVycml0b3xlbnwwfHx8fDE3NzAwNzc2MjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "chicken burrito"
+    },
+    {
+      "id": "food-8",
+      "description": "A bowl of guacamole with tortilla chips",
+      "imageUrl": "https://images.unsplash.com/photo-1572453800999-e86217be8e3b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjaGlwcyUyMGd1YWNhbW9sZXxlbnwwfHx8fDE3NzAwNzc2NzN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "chips guacamole"
+    },
+    {
+      "id": "food-9",
+      "description": "A classic pork banh mi sandwich",
+      "imageUrl": "https://images.unsplash.com/photo-1627993214531-13a846173875?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwb3JrJTIwYmFuaCUyMG1pfGVufDB8fHx8MTc3MDA3Nzc1Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pork banh mi"
+    },
+    {
+      "id": "food-10",
+      "description": "Lemongrass chicken banh mi sandwich on a wooden board",
+      "imageUrl": "https://images.unsplash.com/photo-1606011339828-a328769a8451?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjaGlja2VuJTIwYmFuaCUyMG1pfGVufDB8fHx8MTc3MDA3NzgwNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "chicken banh mi"
+    },
+    {
+      "id": "food-11",
+      "description": "A large bowl of Vietnamese beef pho",
+      "imageUrl": "https://images.unsplash.com/photo-1597335967006-23caf5e4a06b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxiZWVmJTIwcGhvJTIwJTIwdmlldG5hbWVzZXxlbnwwfHx8fDE3NzAwNzc4NDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "beef pho"
+    }
+  ]
+}
